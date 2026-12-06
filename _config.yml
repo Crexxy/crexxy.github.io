@@ -1,0 +1,11 @@
+title: Samet Burak Gülten
+author: Samet Burak Gülten
+description: >-
+  Computer Engineering student interested in AI engineering,
+  embedded systems, and unmanned vehicles.
+theme: minima
+
+# Pages shown in the top navigation bar
+header_pages:
+  - index.md
+  - about.md
